@@ -1117,10 +1117,24 @@
       "no_certificate_data": "Brak danych certyfikatu",
       "seconds": "sekundy",
       "stats": {
+        "last_14_days": "Ostatnie 14 dni",
         "last_24_hours": "Ostatnie 24 godziny",
         "last_30_days": "Ostatnie 30 dni",
         "last_365_days": "Ostatnie 365 dni",
         "last_7_days": "Ostatnie 7 dni"
+      },
+      "status_history": {
+        "days_ago": "{{count}} dni temu",
+        "downtime": "Awaria",
+        "hours_ago": "{{count}} godz. temu",
+        "no_data": "Brak danych",
+        "now": "Teraz",
+        "operational": "Działa",
+        "partial_outage": "Częściowa awaria",
+        "per_bar_hours": "{{count}} godz. / słupek",
+        "per_bar_minutes": "{{count}} min / słupek",
+        "title": "Historia statusu",
+        "today": "Dzisiaj"
       },
       "status": {
         "down": "W dół",
@@ -2136,12 +2150,15 @@
   },
   "timezone": {
     "average": "Średnia",
+    "last_14_days": "Ostatnie 14 dni",
     "last_24_hours": "Ostatnie 24 godziny",
     "last_3_hours": "Ostatnie 3 godziny",
     "last_3_months": "Ostatnie 3 miesiące",
+    "last_30_days": "Ostatnie 30 dni",
     "last_30_minutes": "Ostatnie 30 minut",
     "last_6_hours": "Ostatnie 6 godzin",
     "last_7_days": "Ostatnie 7 dni",
+    "last_90_days": "Ostatnie 90 dni",
     "maximum": "Maksymalna",
     "minimum": "Minimalny",
     "ms": "ms",

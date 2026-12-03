@@ -1117,10 +1117,24 @@
       "no_certificate_data": "無憑證資料",
       "seconds": "秒",
       "stats": {
+        "last_14_days": "過去 14 天",
         "last_24_hours": "最近24小時",
         "last_30_days": "最近 30 天",
         "last_365_days": "最近 365 天",
         "last_7_days": "最近7天"
+      },
+      "status_history": {
+        "days_ago": "{{count}} 天前",
+        "downtime": "中斷",
+        "hours_ago": "{{count}} 小時前",
+        "no_data": "無資料",
+        "now": "現在",
+        "operational": "正常運作",
+        "partial_outage": "部分中斷",
+        "per_bar_hours": "{{count}} 小時 / 格",
+        "per_bar_minutes": "{{count}} 分鐘 / 格",
+        "title": "狀態歷史",
+        "today": "今天"
       },
       "status": {
         "down": "停機",
@@ -2136,12 +2150,15 @@
   },
   "timezone": {
     "average": "平均",
+    "last_14_days": "過去 14 天",
     "last_24_hours": "最近 24 小時",
     "last_3_hours": "最近 3 小時",
     "last_3_months": "最近3個月",
+    "last_30_days": "過去 30 天",
     "last_30_minutes": "最近30分鐘",
     "last_6_hours": "最近 6 小時",
     "last_7_days": "最近 7 天",
+    "last_90_days": "過去 90 天",
     "maximum": "最大",
     "minimum": "最小",
     "ms": "毫秒",

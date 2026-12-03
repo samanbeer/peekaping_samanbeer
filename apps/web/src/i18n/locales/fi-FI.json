@@ -1117,10 +1117,24 @@
       "no_certificate_data": "Ei sertifikaattitietoja",
       "seconds": "sekuntia",
       "stats": {
+        "last_14_days": "Viimeiset 14 päivää",
         "last_24_hours": "Viimeiset 24 tuntia",
         "last_30_days": "Viimeiset 30 päivää",
         "last_365_days": "Viimeiset 365 päivää",
         "last_7_days": "Viimeiset 7 päivää"
+      },
+      "status_history": {
+        "days_ago": "{{count}} päivää sitten",
+        "downtime": "Katkos",
+        "hours_ago": "{{count}} tuntia sitten",
+        "no_data": "Ei tietoja",
+        "now": "Nyt",
+        "operational": "Toiminnassa",
+        "partial_outage": "Osittainen katkos",
+        "per_bar_hours": "{{count}} t / palkki",
+        "per_bar_minutes": "{{count}} min / palkki",
+        "title": "Tilahistoria",
+        "today": "Tänään"
       },
       "status": {
         "down": "Poissa",
@@ -2136,12 +2150,15 @@
   },
   "timezone": {
     "average": "Keskiarvo",
+    "last_14_days": "Viimeiset 14 päivää",
     "last_24_hours": "Viimeiset 24 tuntia",
     "last_3_hours": "Viimeiset 3 tuntia",
     "last_3_months": "Viimeiset 3 kuukautta",
+    "last_30_days": "Viimeiset 30 päivää",
     "last_30_minutes": "Viimeiset 30 minuuttia",
     "last_6_hours": "Viimeiset 6 tuntia",
     "last_7_days": "Viimeiset 7 päivää",
+    "last_90_days": "Viimeiset 90 päivää",
     "maximum": "Maksimi",
     "minimum": "Minimi",
     "ms": "ms",

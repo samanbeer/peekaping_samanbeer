@@ -1117,10 +1117,24 @@
       "no_certificate_data": "Ez dago ziurtagiri daturik",
       "seconds": "segundoak",
       "stats": {
+        "last_14_days": "Azken 14 egunak",
         "last_24_hours": "Azken 24 ordu",
         "last_30_days": "Azken 30 egun",
         "last_365_days": "Azken 365 egun",
         "last_7_days": "Azken 7 egun"
+      },
+      "status_history": {
+        "days_ago": "duela {{count}} egun",
+        "downtime": "Etenaldia",
+        "hours_ago": "duela {{count}} ordu",
+        "no_data": "Daturik ez",
+        "now": "Orain",
+        "operational": "Operatibo",
+        "partial_outage": "Etenaldi partziala",
+        "per_bar_hours": "{{count}} h / barra",
+        "per_bar_minutes": "{{count}} min / barra",
+        "title": "Egoeraren historia",
+        "today": "Gaur"
       },
       "status": {
         "down": "Behera",
@@ -2136,12 +2150,15 @@
   },
   "timezone": {
     "average": "batezbestekoa",
+    "last_14_days": "Azken 14 egunak",
     "last_24_hours": "Azken 24 orduak",
     "last_3_hours": "Azken 3 orduak",
     "last_3_months": "Azken 3 hilabeteak",
+    "last_30_days": "Azken 30 egunak",
     "last_30_minutes": "Azken 30 minutu",
     "last_6_hours": "Azken 6 ordu",
     "last_7_days": "Azken 7 egun",
+    "last_90_days": "Azken 90 egunak",
     "maximum": "Maximoa",
     "minimum": "Gutxieneko",
     "ms": "ms",

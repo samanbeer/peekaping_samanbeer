@@ -17,6 +17,7 @@ import {
   postMonitorsByIdResetMutation,
 } from "@/api/@tanstack/react-query.gen";
 import { Chart } from "@/components/app-chart-example";
+import { StatusHistoryBars } from "./status-history-bars";
 import BarHistory from "@/components/bars";
 import {
   AlertDialog,
@@ -758,6 +759,11 @@ const MonitorPageContent = () => {
             </div>
           </CardContent>
         </Card>
+
+        <StatusHistoryBars
+          id={id!}
+          locations={showLocations ? locations : undefined}
+        />
 
         <Chart id={id!} locations={showLocations ? locations : undefined} />
 

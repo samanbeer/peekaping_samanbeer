@@ -1117,10 +1117,24 @@
       "no_certificate_data": "کوئی سرٹیفکیٹ ڈیٹا نہیں",
       "seconds": "ثانیہ",
       "stats": {
+        "last_14_days": "آخری 14 دن",
         "last_24_hours": "آخری 24 گھنٹے",
         "last_30_days": "آخری 30 دن",
         "last_365_days": "پچھلے 365 دن",
         "last_7_days": "آخری 7 دن"
+      },
+      "status_history": {
+        "days_ago": "{{count}} دن پہلے",
+        "downtime": "بندش",
+        "hours_ago": "{{count}} گھنٹے پہلے",
+        "no_data": "کوئی ڈیٹا نہیں",
+        "now": "ابھی",
+        "operational": "فعال",
+        "partial_outage": "جزوی بندش",
+        "per_bar_hours": "{{count}} گھنٹے / بار",
+        "per_bar_minutes": "{{count}} منٹ / بار",
+        "title": "اسٹیٹس کی تاریخ",
+        "today": "آج"
       },
       "status": {
         "down": "ڈاؤن",
@@ -2135,12 +2149,15 @@
   },
   "timezone": {
     "average": "اوسط",
+    "last_14_days": "آخری 14 دن",
     "last_24_hours": "پچھلے 24 گھنٹے",
     "last_3_hours": "گزشتہ 3 گھنٹے",
     "last_3_months": "پچھلے 3 ماہ",
+    "last_30_days": "آخری 30 دن",
     "last_30_minutes": "گزشتہ 30 منٹ",
     "last_6_hours": "پچھلے 6 گھنٹے",
     "last_7_days": "گزشتہ 7 دن",
+    "last_90_days": "آخری 90 دن",
     "maximum": "زیادہ سے زیادہ",
     "minimum": "کم از کم",
     "ms": "ملی سیکنڈ",

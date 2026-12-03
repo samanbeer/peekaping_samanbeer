@@ -1117,10 +1117,24 @@
       "no_certificate_data": "Žádná data o certifikátu",
       "seconds": "sekundy",
       "stats": {
+        "last_14_days": "Posledních 14 dní",
         "last_24_hours": "Posledních 24 hodin",
         "last_30_days": "Posledních 30 dní",
         "last_365_days": "Posledních 365 dní",
         "last_7_days": "Posledních 7 dnů"
+      },
+      "status_history": {
+        "days_ago": "před {{count}} dny",
+        "downtime": "Výpadek",
+        "hours_ago": "před {{count}} hodinami",
+        "no_data": "Bez dat",
+        "now": "Nyní",
+        "operational": "V provozu",
+        "partial_outage": "Částečný výpadek",
+        "per_bar_hours": "{{count}} h / sloupec",
+        "per_bar_minutes": "{{count}} min / sloupec",
+        "title": "Historie stavu",
+        "today": "Dnes"
       },
       "status": {
         "down": "Nedostupný",
@@ -2136,12 +2150,15 @@
   },
   "timezone": {
     "average": "Průměr",
+    "last_14_days": "Posledních 14 dní",
     "last_24_hours": "Posledních 24 hodin",
     "last_3_hours": "Poslední 3 hodiny",
     "last_3_months": "Poslední 3 měsíce",
+    "last_30_days": "Posledních 30 dní",
     "last_30_minutes": "Posledních 30 minut",
     "last_6_hours": "Posledních 6 hodin",
     "last_7_days": "Posledních 7 dní",
+    "last_90_days": "Posledních 90 dní",
     "maximum": "Maximální",
     "minimum": "Minimální",
     "ms": "ms",

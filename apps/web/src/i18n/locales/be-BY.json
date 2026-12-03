@@ -1117,10 +1117,24 @@
       "no_certificate_data": "Няма дадзеных аб сертыфікаце",
       "seconds": "sekundy",
       "stats": {
+        "last_14_days": "Апошнія 14 дзён",
         "last_24_hours": "Апошнія 24 гадзіны",
         "last_30_days": "Апошнія 30 дзён",
         "last_365_days": "Апошнія 365 дзён",
         "last_7_days": "Апошнія 7 дзён"
+      },
+      "status_history": {
+        "days_ago": "{{count}} дзён таму",
+        "downtime": "Прастой",
+        "hours_ago": "{{count}} гадз. таму",
+        "no_data": "Няма даных",
+        "now": "Зараз",
+        "operational": "Працуе",
+        "partial_outage": "Частковы збой",
+        "per_bar_hours": "{{count}} гадз / слупок",
+        "per_bar_minutes": "{{count}} хв / слупок",
+        "title": "Гісторыя статусу",
+        "today": "Сёння"
       },
       "status": {
         "down": "Недаступна",
@@ -2136,12 +2150,15 @@
   },
   "timezone": {
     "average": "сярэдні",
+    "last_14_days": "Апошнія 14 дзён",
     "last_24_hours": "Апошнія 24 гадзіны",
     "last_3_hours": "Апошнія 3 гадзіны",
     "last_3_months": "Апошнія 3 месяцы",
+    "last_30_days": "Апошнія 30 дзён",
     "last_30_minutes": "Апошнія 30 хвілін",
     "last_6_hours": "Апошнія 6 гадзін",
     "last_7_days": "Апошнія 7 дзён",
+    "last_90_days": "Апошнія 90 дзён",
     "maximum": "Максімум",
     "minimum": "Мінімум",
     "ms": "мс",

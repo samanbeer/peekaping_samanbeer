@@ -1117,10 +1117,24 @@
       "no_certificate_data": "Nėra sertifikato duomenų",
       "seconds": "sekundės",
       "stats": {
+        "last_14_days": "Pastarosios 14 dienų",
         "last_24_hours": "Paskutinės 24 valandos",
         "last_30_days": "Pastarųjų 30 dienų",
         "last_365_days": "paskutiniai 365 dienų",
         "last_7_days": "Paskutiniai 7 dienų"
+      },
+      "status_history": {
+        "days_ago": "prieš {{count}} d.",
+        "downtime": "Prastova",
+        "hours_ago": "prieš {{count}} val.",
+        "no_data": "Nėra duomenų",
+        "now": "Dabar",
+        "operational": "Veikia",
+        "partial_outage": "Dalinis sutrikimas",
+        "per_bar_hours": "{{count}} val. / stulpelis",
+        "per_bar_minutes": "{{count}} min. / stulpelis",
+        "title": "Būsenos istorija",
+        "today": "Šiandien"
       },
       "status": {
         "down": "Neveikia",
@@ -2136,12 +2150,15 @@
   },
   "timezone": {
     "average": "Vidurkis",
+    "last_14_days": "Pastarosios 14 dienų",
     "last_24_hours": "Paskutiniai 24 valandos",
     "last_3_hours": "Past 3 valandų",
     "last_3_months": "Paskutiniai 3 mėnesiai",
+    "last_30_days": "Pastarosios 30 dienų",
     "last_30_minutes": "Pastarųjų 30 minučių",
     "last_6_hours": "Paskutiniai 6 valandos",
     "last_7_days": "Paskutinės 7 dienos",
+    "last_90_days": "Pastarosios 90 dienų",
     "maximum": "Maksimumas",
     "minimum": "Minimumas",
     "ms": "ms",

@@ -1117,10 +1117,24 @@
       "no_certificate_data": "Sertifikaatiandmeid pole",
       "seconds": "sekundit",
       "stats": {
+        "last_14_days": "Viimased 14 päeva",
         "last_24_hours": "Viimased 24 tundi",
         "last_30_days": "Viimased 30 päeva",
         "last_365_days": "Viimased 365 päeva",
         "last_7_days": "Viimased 7 päeva"
+      },
+      "status_history": {
+        "days_ago": "{{count}} päeva tagasi",
+        "downtime": "Katkestus",
+        "hours_ago": "{{count}} tundi tagasi",
+        "no_data": "Andmed puuduvad",
+        "now": "Praegu",
+        "operational": "Töökorras",
+        "partial_outage": "Osaline katkestus",
+        "per_bar_hours": "{{count}} t / tulp",
+        "per_bar_minutes": "{{count}} min / tulp",
+        "title": "Oleku ajalugu",
+        "today": "Täna"
       },
       "status": {
         "down": "Alla",
@@ -2136,12 +2150,15 @@
   },
   "timezone": {
     "average": "Keskmine",
+    "last_14_days": "Viimased 14 päeva",
     "last_24_hours": "Viimased 24 tundi",
     "last_3_hours": "Viimased 3 tundi",
     "last_3_months": "Viimased 3 kuud",
+    "last_30_days": "Viimased 30 päeva",
     "last_30_minutes": "Viimased 30 minutit",
     "last_6_hours": "Viimased 6 tundi",
     "last_7_days": "Viimased 7 päeva",
+    "last_90_days": "Viimased 90 päeva",
     "maximum": "Maksimum",
     "minimum": "Minimaalne",
     "ms": "ms",

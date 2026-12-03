@@ -1117,10 +1117,24 @@
       "no_certificate_data": "Нема података о сертификату",
       "seconds": "секунде",
       "stats": {
+        "last_14_days": "Последњих 14 дана",
         "last_24_hours": "Последњих 24 часа",
         "last_30_days": "Последњих 30 дана",
         "last_365_days": "Последња 365 дана",
         "last_7_days": "Последњих 7 дана"
+      },
+      "status_history": {
+        "days_ago": "пре {{count}} дана",
+        "downtime": "Прекид рада",
+        "hours_ago": "пре {{count}} сати",
+        "no_data": "Нема података",
+        "now": "Сада",
+        "operational": "Оперативно",
+        "partial_outage": "Делимични прекид",
+        "per_bar_hours": "{{count}} ч / стубац",
+        "per_bar_minutes": "{{count}} мин / стубац",
+        "title": "Историја статуса",
+        "today": "Данас"
       },
       "status": {
         "down": "Недоступан",
@@ -2135,12 +2149,15 @@
   },
   "timezone": {
     "average": "Средња",
+    "last_14_days": "Последњих 14 дана",
     "last_24_hours": "Последњих 24 сата",
     "last_3_hours": "Последње 3 сата",
     "last_3_months": "Последњих 3 месеца",
+    "last_30_days": "Последњих 30 дана",
     "last_30_minutes": "Последњих 30 минута",
     "last_6_hours": "Последњих 6 сати",
     "last_7_days": "Poslednjih 7 dana",
+    "last_90_days": "Последњих 90 дана",
     "maximum": "Максимум",
     "minimum": "минимум",
     "ms": "мс",

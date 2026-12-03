@@ -1117,10 +1117,24 @@
       "no_certificate_data": "Níl sonraí ar an gceartúireacht",
       "seconds": "soicindí",
       "stats": {
+        "last_14_days": "14 lá anuas",
         "last_24_hours": "24 uair an chloig anuas",
         "last_30_days": "30 lá deireanach",
         "last_365_days": "365 lá anuas",
         "last_7_days": "7 lá deireanach"
+      },
+      "status_history": {
+        "days_ago": "{{count}} lá ó shin",
+        "downtime": "Am neamhfhónaimh",
+        "hours_ago": "{{count}} uair ó shin",
+        "no_data": "Gan sonraí",
+        "now": "Anois",
+        "operational": "Ag feidhmiú",
+        "partial_outage": "Briseadh páirteach",
+        "per_bar_hours": "{{count}}u / barra",
+        "per_bar_minutes": "{{count}}n / barra",
+        "title": "Stair Stádais",
+        "today": "Inniu"
       },
       "status": {
         "down": "Síos",
@@ -2135,12 +2149,15 @@
   },
   "timezone": {
     "average": "Meán",
+    "last_14_days": "14 lá anuas",
     "last_24_hours": "24 uair an chloig seo caite",
     "last_3_hours": "3 uair an chloig seo caite",
     "last_3_months": "Trí mhí deireanach",
+    "last_30_days": "30 lá anuas",
     "last_30_minutes": "30 nóiméad seo caite",
     "last_6_hours": "Na 6 uair seo caite",
     "last_7_days": "7 lá deireanach",
+    "last_90_days": "90 lá anuas",
     "maximum": "Uachtair",
     "minimum": "Íochtair",
     "ms": "ms",

@@ -1117,10 +1117,24 @@
       "no_certificate_data": "אין נתוני תעודה",
       "seconds": "שניות",
       "stats": {
+        "last_14_days": "14 הימים האחרונים",
         "last_24_hours": "24 השעות האחרונות",
         "last_30_days": "30 הימים האחרונים",
         "last_365_days": "365 ימים אחרונים",
         "last_7_days": "7 ימים אחרונים"
+      },
+      "status_history": {
+        "days_ago": "לפני {{count}} ימים",
+        "downtime": "השבתה",
+        "hours_ago": "לפני {{count}} שעות",
+        "no_data": "אין נתונים",
+        "now": "עכשיו",
+        "operational": "פעיל",
+        "partial_outage": "תקלה חלקית",
+        "per_bar_hours": "{{count}} שע׳ / עמודה",
+        "per_bar_minutes": "{{count}} דק׳ / עמודה",
+        "title": "היסטוריית סטטוס",
+        "today": "היום"
       },
       "status": {
         "down": "לא זמין",
@@ -2136,12 +2150,15 @@
   },
   "timezone": {
     "average": "ממוצע",
+    "last_14_days": "14 הימים האחרונים",
     "last_24_hours": "24 השעות האחרונות",
     "last_3_hours": "3 השעות האחרונות",
     "last_3_months": "3 החודשים האחרונים",
+    "last_30_days": "30 הימים האחרונים",
     "last_30_minutes": "30 דקות אחרונות",
     "last_6_hours": "6 השעות האחרונות",
     "last_7_days": "7 הימים האחרונים",
+    "last_90_days": "90 הימים האחרונים",
     "maximum": "מקסימום",
     "minimum": "מינימום",
     "ms": "מ״ש",

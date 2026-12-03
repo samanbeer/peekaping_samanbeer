@@ -1117,10 +1117,24 @@
       "no_certificate_data": "Ni podatkov o certifikatu",
       "seconds": "sekunde",
       "stats": {
+        "last_14_days": "Zadnjih 14 dni",
         "last_24_hours": "Zadnjih 24 ur",
         "last_30_days": "Zadnjih 30 dni",
         "last_365_days": "Zadnjih 365 dni",
         "last_7_days": "Zadnjih 7 dni"
+      },
+      "status_history": {
+        "days_ago": "pred {{count}} dnevi",
+        "downtime": "Izpad",
+        "hours_ago": "pred {{count}} urami",
+        "no_data": "Ni podatkov",
+        "now": "Zdaj",
+        "operational": "Deluje",
+        "partial_outage": "Delni izpad",
+        "per_bar_hours": "{{count}} h / stolpec",
+        "per_bar_minutes": "{{count}} min / stolpec",
+        "title": "Zgodovina stanja",
+        "today": "Danes"
       },
       "status": {
         "down": "Ne deluje",
@@ -2136,12 +2150,15 @@
   },
   "timezone": {
     "average": "Povprečje",
+    "last_14_days": "Zadnjih 14 dni",
     "last_24_hours": "Zadnjih 24 ur",
     "last_3_hours": "Zadnjih 3 ur",
     "last_3_months": "Zadnja 3 meseca",
+    "last_30_days": "Zadnjih 30 dni",
     "last_30_minutes": "Zadnjih 30 minut",
     "last_6_hours": "Zadnjih 6 ur",
     "last_7_days": "Zadnjih 7 dni",
+    "last_90_days": "Zadnjih 90 dni",
     "maximum": "Največje",
     "minimum": "Najmanjše",
     "ms": "ms",

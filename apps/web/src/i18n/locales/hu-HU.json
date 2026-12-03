@@ -1117,10 +1117,24 @@
       "no_certificate_data": "Nincs tanúsítvány adat",
       "seconds": "másodperc",
       "stats": {
+        "last_14_days": "Elmúlt 14 nap",
         "last_24_hours": "Utolsó 24 óra",
         "last_30_days": "Utolsó 30 nap",
         "last_365_days": "Utolsó 365 nap",
         "last_7_days": "Az elmúlt 7 nap"
+      },
+      "status_history": {
+        "days_ago": "{{count}} napja",
+        "downtime": "Leállás",
+        "hours_ago": "{{count}} órája",
+        "no_data": "Nincs adat",
+        "now": "Most",
+        "operational": "Működik",
+        "partial_outage": "Részleges kimaradás",
+        "per_bar_hours": "{{count}} ó / sáv",
+        "per_bar_minutes": "{{count}} p / sáv",
+        "title": "Állapotelőzmények",
+        "today": "Ma"
       },
       "status": {
         "down": "Leáll",
@@ -2136,12 +2150,15 @@
   },
   "timezone": {
     "average": "Átlag",
+    "last_14_days": "Elmúlt 14 nap",
     "last_24_hours": "Utolsó 24 óra",
     "last_3_hours": "Utolsó 3 óra",
     "last_3_months": "Utolsó 3 hónap",
+    "last_30_days": "Elmúlt 30 nap",
     "last_30_minutes": "Utolsó 30 perc",
     "last_6_hours": "Utolsó 6 óra",
     "last_7_days": "Utolsó 7 nap",
+    "last_90_days": "Elmúlt 90 nap",
     "maximum": "Maximum",
     "minimum": "Minimum",
     "ms": "ms",

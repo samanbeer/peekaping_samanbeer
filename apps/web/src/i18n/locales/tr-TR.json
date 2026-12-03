@@ -1117,10 +1117,24 @@
       "no_certificate_data": "Sertifika verisi yok",
       "seconds": "saniye",
       "stats": {
+        "last_14_days": "Son 14 gün",
         "last_24_hours": "Son 24 saat",
         "last_30_days": "Son 30 gün",
         "last_365_days": "Son 365 gün",
         "last_7_days": "Son 7 gün"
+      },
+      "status_history": {
+        "days_ago": "{{count}} gün önce",
+        "downtime": "Kesinti",
+        "hours_ago": "{{count}} saat önce",
+        "no_data": "Veri yok",
+        "now": "Şimdi",
+        "operational": "Çalışıyor",
+        "partial_outage": "Kısmi kesinti",
+        "per_bar_hours": "{{count}} sa / çubuk",
+        "per_bar_minutes": "{{count}} dk / çubuk",
+        "title": "Durum Geçmişi",
+        "today": "Bugün"
       },
       "status": {
         "down": "Çalışmıyor",
@@ -2136,12 +2150,15 @@
   },
   "timezone": {
     "average": "Ortalama",
+    "last_14_days": "Son 14 gün",
     "last_24_hours": "Son 24 saat",
     "last_3_hours": "Son 3 saat",
     "last_3_months": "Son 3 ay",
+    "last_30_days": "Son 30 gün",
     "last_30_minutes": "Son 30 dakika",
     "last_6_hours": "Son 6 saat",
     "last_7_days": "Son 7 gün",
+    "last_90_days": "Son 90 gün",
     "maximum": "Maksimum",
     "minimum": "Minimum",
     "ms": "ms",

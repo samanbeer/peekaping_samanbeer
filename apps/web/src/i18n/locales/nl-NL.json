@@ -1117,10 +1117,24 @@
       "no_certificate_data": "Geen certificaatgegevens",
       "seconds": "seconden",
       "stats": {
+        "last_14_days": "Laatste 14 dagen",
         "last_24_hours": "Laatste 24 uur",
         "last_30_days": "Laatste 30 dagen",
         "last_365_days": "Laatste 365 dagen",
         "last_7_days": "Laatste 7 dagen"
+      },
+      "status_history": {
+        "days_ago": "{{count}} dagen geleden",
+        "downtime": "Storing",
+        "hours_ago": "{{count}} uur geleden",
+        "no_data": "Geen gegevens",
+        "now": "Nu",
+        "operational": "Operationeel",
+        "partial_outage": "Gedeeltelijke storing",
+        "per_bar_hours": "{{count}}u / balk",
+        "per_bar_minutes": "{{count}}m / balk",
+        "title": "Statusgeschiedenis",
+        "today": "Vandaag"
       },
       "status": {
         "down": "Uitgevallen",
@@ -2136,12 +2150,15 @@
   },
   "timezone": {
     "average": "Gemiddelde",
+    "last_14_days": "Laatste 14 dagen",
     "last_24_hours": "Laatste 24 uur",
     "last_3_hours": "Laatste 3 uur",
     "last_3_months": "Laatste 3 maanden",
+    "last_30_days": "Laatste 30 dagen",
     "last_30_minutes": "Laatste 30 minuten",
     "last_6_hours": "Laatste 6 uur",
     "last_7_days": "Laatste 7 dagen",
+    "last_90_days": "Laatste 90 dagen",
     "maximum": "Maximaal",
     "minimum": "Minimum",
     "ms": "ms",

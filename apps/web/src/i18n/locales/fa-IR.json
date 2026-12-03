@@ -1117,10 +1117,24 @@
       "no_certificate_data": "داده گواهی وجود ندارد",
       "seconds": "ثانیه",
       "stats": {
+        "last_14_days": "۱۴ روز گذشته",
         "last_24_hours": "آخرین ۲۴ ساعت",
         "last_30_days": "آخرین ۳۰ روز",
         "last_365_days": "آخرین ۳۶۵ روز",
         "last_7_days": "آخرین 7 روز"
+      },
+      "status_history": {
+        "days_ago": "{{count}} روز پیش",
+        "downtime": "قطعی",
+        "hours_ago": "{{count}} ساعت پیش",
+        "no_data": "بدون داده",
+        "now": "اکنون",
+        "operational": "فعال",
+        "partial_outage": "قطعی جزئی",
+        "per_bar_hours": "{{count}} ساعت / ستون",
+        "per_bar_minutes": "{{count}} دقیقه / ستون",
+        "title": "تاریخچه وضعیت",
+        "today": "امروز"
       },
       "status": {
         "down": "خاموش",
@@ -2136,12 +2150,15 @@
   },
   "timezone": {
     "average": "متوسط",
+    "last_14_days": "۱۴ روز گذشته",
     "last_24_hours": "24 ساعت گذشته",
     "last_3_hours": "آخرین ۳ ساعت",
     "last_3_months": "آخرین ۳ ماه",
+    "last_30_days": "۳۰ روز گذشته",
     "last_30_minutes": "آخرین ۳۰ دقیقه",
     "last_6_hours": "آخرین 6 ساعت",
     "last_7_days": "آخرین ۷ روز",
+    "last_90_days": "۹۰ روز گذشته",
     "maximum": "حداکثر",
     "minimum": "حداقل",
     "ms": "میلی‌ثانیه",

@@ -1117,10 +1117,24 @@
       "no_certificate_data": "Keine Zertifikatsdaten vorhanden",
       "seconds": "Sekunden",
       "stats": {
+        "last_14_days": "Letzte 14 Tage",
         "last_24_hours": "Letzte 24 Stunden",
         "last_30_days": "Letzte 30 Tage",
         "last_365_days": "Letzte 365 Tage",
         "last_7_days": "Letzte 7 Tage"
+      },
+      "status_history": {
+        "days_ago": "vor {{count}} Tagen",
+        "downtime": "Ausfall",
+        "hours_ago": "vor {{count}} Stunden",
+        "no_data": "Keine Daten",
+        "now": "Jetzt",
+        "operational": "Betriebsbereit",
+        "partial_outage": "Teilausfall",
+        "per_bar_hours": "{{count}} Std. / Balken",
+        "per_bar_minutes": "{{count}} Min. / Balken",
+        "title": "Statusverlauf",
+        "today": "Heute"
       },
       "status": {
         "down": "Ausfall",
@@ -2136,12 +2150,15 @@
   },
   "timezone": {
     "average": "Durchschnitt",
+    "last_14_days": "Letzte 14 Tage",
     "last_24_hours": "Letzte 24 Stunden",
     "last_3_hours": "Letzte 3 Stunden",
     "last_3_months": "Letzte 3 Monate",
+    "last_30_days": "Letzte 30 Tage",
     "last_30_minutes": "Letzte 30 Minuten",
     "last_6_hours": "Letzte 6 Stunden",
     "last_7_days": "Letzte 7 Tage",
+    "last_90_days": "Letzte 90 Tage",
     "maximum": "Maximalwert",
     "minimum": "Mindestwert",
     "ms": "ms",

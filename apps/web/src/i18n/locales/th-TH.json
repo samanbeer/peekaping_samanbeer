@@ -1117,10 +1117,24 @@
       "no_certificate_data": "ไม่มีข้อมูลใบรับรอง",
       "seconds": "วินาที",
       "stats": {
+        "last_14_days": "14 วันที่ผ่านมา",
         "last_24_hours": "24 ชั่วโมงที่ผ่านมา",
         "last_30_days": "30 วันล่าสุด",
         "last_365_days": "365 วันที่ผ่านมา",
         "last_7_days": "7 วันที่ผ่านมา"
+      },
+      "status_history": {
+        "days_ago": "{{count}} วันที่แล้ว",
+        "downtime": "ขัดข้อง",
+        "hours_ago": "{{count}} ชั่วโมงที่แล้ว",
+        "no_data": "ไม่มีข้อมูล",
+        "now": "ตอนนี้",
+        "operational": "ทำงานปกติ",
+        "partial_outage": "ขัดข้องบางส่วน",
+        "per_bar_hours": "{{count}} ชม. / แท่ง",
+        "per_bar_minutes": "{{count}} นาที / แท่ง",
+        "title": "ประวัติสถานะ",
+        "today": "วันนี้"
       },
       "status": {
         "down": "หยุดทำงาน",
@@ -2136,12 +2150,15 @@
   },
   "timezone": {
     "average": "ค่าเฉลี่ย",
+    "last_14_days": "14 วันที่ผ่านมา",
     "last_24_hours": "24 ชั่วโมงล่าสุด",
     "last_3_hours": "3 ชั่วโมงล่าสุด",
     "last_3_months": "3 เดือนล่าสุด",
+    "last_30_days": "30 วันที่ผ่านมา",
     "last_30_minutes": "30 นาทีที่ผ่านมา",
     "last_6_hours": "6 ชั่วโมงล่าสุด",
     "last_7_days": "7 วันที่ผ่านมา",
+    "last_90_days": "90 วันที่ผ่านมา",
     "maximum": "สูงสุด",
     "minimum": "ขั้นต่ำ",
     "ms": "มิลลิวินาที",

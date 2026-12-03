@@ -1117,10 +1117,24 @@
       "no_certificate_data": "Không có dữ liệu chứng chỉ",
       "seconds": "giây",
       "stats": {
+        "last_14_days": "14 ngày qua",
         "last_24_hours": "24 giờ qua",
         "last_30_days": "30 ngày gần đây",
         "last_365_days": "365 ngày gần nhất",
         "last_7_days": "7 ngày qua"
+      },
+      "status_history": {
+        "days_ago": "{{count}} ngày trước",
+        "downtime": "Ngừng hoạt động",
+        "hours_ago": "{{count}} giờ trước",
+        "no_data": "Không có dữ liệu",
+        "now": "Hiện tại",
+        "operational": "Hoạt động bình thường",
+        "partial_outage": "Gián đoạn một phần",
+        "per_bar_hours": "{{count}} giờ / cột",
+        "per_bar_minutes": "{{count}} phút / cột",
+        "title": "Lịch sử trạng thái",
+        "today": "Hôm nay"
       },
       "status": {
         "down": "Ngừng",
@@ -2136,12 +2150,15 @@
   },
   "timezone": {
     "average": "Trung bình",
+    "last_14_days": "14 ngày qua",
     "last_24_hours": "24 giờ qua",
     "last_3_hours": "3 giờ qua",
     "last_3_months": "3 tháng gần nhất",
+    "last_30_days": "30 ngày qua",
     "last_30_minutes": "30 phút trước",
     "last_6_hours": "6 giờ qua",
     "last_7_days": "7 ngày gần nhất",
+    "last_90_days": "90 ngày qua",
     "maximum": "Tối đa",
     "minimum": "Tối thiểu",
     "ms": "ms",

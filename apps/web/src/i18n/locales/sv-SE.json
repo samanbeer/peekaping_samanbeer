@@ -1117,10 +1117,24 @@
       "no_certificate_data": "Ingen certifikatdata",
       "seconds": "sekunder",
       "stats": {
+        "last_14_days": "Senaste 14 dagarna",
         "last_24_hours": "Senaste 24 timmar",
         "last_30_days": "Senaste 30 dagar",
         "last_365_days": "Senaste 365 dagar",
         "last_7_days": "Senaste 7 dagar"
+      },
+      "status_history": {
+        "days_ago": "{{count}} dagar sedan",
+        "downtime": "Driftstopp",
+        "hours_ago": "{{count}} timmar sedan",
+        "no_data": "Ingen data",
+        "now": "Nu",
+        "operational": "I drift",
+        "partial_outage": "Delvis störning",
+        "per_bar_hours": "{{count}} h / stapel",
+        "per_bar_minutes": "{{count}} min / stapel",
+        "title": "Statushistorik",
+        "today": "Idag"
       },
       "status": {
         "down": "Ned",
@@ -2136,12 +2150,15 @@
   },
   "timezone": {
     "average": "Genomsnitt",
+    "last_14_days": "Senaste 14 dagarna",
     "last_24_hours": "Senaste 24 timmar",
     "last_3_hours": "Senaste 3 timmar",
     "last_3_months": "Senaste 3 månader",
+    "last_30_days": "Senaste 30 dagarna",
     "last_30_minutes": "Senaste 30 minuterna",
     "last_6_hours": "Senaste 6 timmarna",
     "last_7_days": "Senaste 7 dagar",
+    "last_90_days": "Senaste 90 dagarna",
     "maximum": "Maximal",
     "minimum": "Minsta",
     "ms": "ms",

@@ -1117,10 +1117,24 @@
       "no_certificate_data": "Sem dados de certificado",
       "seconds": "segundos",
       "stats": {
+        "last_14_days": "Últimos 14 dias",
         "last_24_hours": "Últimas 24 horas",
         "last_30_days": "Últimos 30 dias",
         "last_365_days": "Últimos 365 dias",
         "last_7_days": "Últimos 7 dias"
+      },
+      "status_history": {
+        "days_ago": "há {{count}} dias",
+        "downtime": "Indisponibilidade",
+        "hours_ago": "há {{count}} horas",
+        "no_data": "Sem dados",
+        "now": "Agora",
+        "operational": "Operacional",
+        "partial_outage": "Interrupção parcial",
+        "per_bar_hours": "{{count}}h / barra",
+        "per_bar_minutes": "{{count}}m / barra",
+        "title": "Histórico de status",
+        "today": "Hoje"
       },
       "status": {
         "down": "Offline",
@@ -2136,12 +2150,15 @@
   },
   "timezone": {
     "average": "Média",
+    "last_14_days": "Últimos 14 dias",
     "last_24_hours": "Últimas 24 horas",
     "last_3_hours": "Últimas 3 horas",
     "last_3_months": "Últimos 3 meses",
+    "last_30_days": "Últimos 30 dias",
     "last_30_minutes": "Últimos 30 minutos",
     "last_6_hours": "Últimas 6 horas",
     "last_7_days": "Últimos 7 dias",
+    "last_90_days": "Últimos 90 dias",
     "maximum": "Máximo",
     "minimum": "Mínimo",
     "ms": "ms",

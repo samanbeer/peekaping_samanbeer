@@ -1117,10 +1117,24 @@
       "no_certificate_data": "لا توجد بيانات الشهادة",
       "seconds": "ثوانٍ",
       "stats": {
+        "last_14_days": "آخر 14 يوماً",
         "last_24_hours": "آخر 24 ساعة",
         "last_30_days": "آخر 30 يوماً",
         "last_365_days": "آخر 365 يوماً",
         "last_7_days": "آخر 7 أيام"
+      },
+      "status_history": {
+        "days_ago": "قبل {{count}} يوماً",
+        "downtime": "توقف",
+        "hours_ago": "قبل {{count}} ساعة",
+        "no_data": "لا توجد بيانات",
+        "now": "الآن",
+        "operational": "يعمل",
+        "partial_outage": "انقطاع جزئي",
+        "per_bar_hours": "{{count}} س / شريط",
+        "per_bar_minutes": "{{count}} د / شريط",
+        "title": "سجل الحالة",
+        "today": "اليوم"
       },
       "status": {
         "down": "خارج الخدمة",
@@ -2136,12 +2150,15 @@
   },
   "timezone": {
     "average": "متوسط",
+    "last_14_days": "آخر 14 يوماً",
     "last_24_hours": "آخر 24 ساعة",
     "last_3_hours": "آخر 3 ساعات",
     "last_3_months": "آخر 3 أشهر",
+    "last_30_days": "آخر 30 يوماً",
     "last_30_minutes": "آخر 30 دقيقة",
     "last_6_hours": "آخر 6 ساعات",
     "last_7_days": "آخر 7 أيام",
+    "last_90_days": "آخر 90 يوماً",
     "maximum": "الحد الأقصى",
     "minimum": "الحد الأدنى",
     "ms": "ميللي ثانية",

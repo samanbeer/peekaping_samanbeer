@@ -1117,10 +1117,24 @@
       "no_certificate_data": "სერტიფიკატის მონაცემები არ არის",
       "seconds": "წამები",
       "stats": {
+        "last_14_days": "ბოლო 14 დღე",
         "last_24_hours": "ბოლო 24 საათი",
         "last_30_days": "ბოლო 30 დღე",
         "last_365_days": "ბოლო 365 დღე",
         "last_7_days": "ბოლო 7 დღე"
+      },
+      "status_history": {
+        "days_ago": "{{count}} დღის წინ",
+        "downtime": "გათიშვა",
+        "hours_ago": "{{count}} საათის წინ",
+        "no_data": "მონაცემები არ არის",
+        "now": "ახლა",
+        "operational": "მუშაობს",
+        "partial_outage": "ნაწილობრივი შეფერხება",
+        "per_bar_hours": "{{count}} სთ / სვეტი",
+        "per_bar_minutes": "{{count}} წთ / სვეტი",
+        "title": "სტატუსის ისტორია",
+        "today": "დღეს"
       },
       "status": {
         "down": "გათიშულია",
@@ -2135,12 +2149,15 @@
   },
   "timezone": {
     "average": "საშუალო",
+    "last_14_days": "ბოლო 14 დღე",
     "last_24_hours": "ბოლო 24 საათი",
     "last_3_hours": "გასული 3 საათი",
     "last_3_months": "ბოლო 3 თვე",
+    "last_30_days": "ბოლო 30 დღე",
     "last_30_minutes": "ბოლო 30 წუთი",
     "last_6_hours": "ბოლო 6 საათი",
     "last_7_days": "ბოლო 7 დღე",
+    "last_90_days": "ბოლო 90 დღე",
     "maximum": "მაქსიმალური",
     "minimum": "მინიმუმ",
     "ms": "მლ",

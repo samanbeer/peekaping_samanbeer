@@ -1117,10 +1117,24 @@
       "no_certificate_data": "无证书数据",
       "seconds": "秒",
       "stats": {
+        "last_14_days": "过去 14 天",
         "last_24_hours": "最近24小时",
         "last_30_days": "最近30天",
         "last_365_days": "过去 365 天",
         "last_7_days": "最近 7 天"
+      },
+      "status_history": {
+        "days_ago": "{{count}} 天前",
+        "downtime": "故障",
+        "hours_ago": "{{count}} 小时前",
+        "no_data": "无数据",
+        "now": "现在",
+        "operational": "正常运行",
+        "partial_outage": "部分故障",
+        "per_bar_hours": "{{count}} 小时 / 格",
+        "per_bar_minutes": "{{count}} 分钟 / 格",
+        "title": "状态历史",
+        "today": "今天"
       },
       "status": {
         "down": "离线",
@@ -2136,12 +2150,15 @@
   },
   "timezone": {
     "average": "平均",
+    "last_14_days": "过去 14 天",
     "last_24_hours": "最近24小时",
     "last_3_hours": "最近3小时",
     "last_3_months": "最近3个月",
+    "last_30_days": "过去 30 天",
     "last_30_minutes": "最近30分钟",
     "last_6_hours": "最近 6 小时",
     "last_7_days": "最近 7 天",
+    "last_90_days": "过去 90 天",
     "maximum": "最大",
     "minimum": "最小",
     "ms": "毫秒",

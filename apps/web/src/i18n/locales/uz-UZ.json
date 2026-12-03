@@ -1117,10 +1117,24 @@
       "no_certificate_data": "Sertifikat ma'lumotlari yo'q",
       "seconds": "soniyalar",
       "stats": {
+        "last_14_days": "So'nggi 14 kun",
         "last_24_hours": "Oxirgi 24 soat",
         "last_30_days": "So'nggi 30 kun",
         "last_365_days": "Oxirgi 365 kun",
         "last_7_days": "So'nggi 7 kun"
+      },
+      "status_history": {
+        "days_ago": "{{count}} kun oldin",
+        "downtime": "Ishlamayapti",
+        "hours_ago": "{{count}} soat oldin",
+        "no_data": "Ma'lumot yo'q",
+        "now": "Hozir",
+        "operational": "Ishlamoqda",
+        "partial_outage": "Qisman uzilish",
+        "per_bar_hours": "{{count}} soat / ustun",
+        "per_bar_minutes": "{{count}} daq / ustun",
+        "title": "Holat tarixi",
+        "today": "Bugun"
       },
       "status": {
         "down": "O‘chirilgan",
@@ -2135,12 +2149,15 @@
   },
   "timezone": {
     "average": "O'rtacha",
+    "last_14_days": "So'nggi 14 kun",
     "last_24_hours": "Oxirgi 24 soat",
     "last_3_hours": "Oxirgi 3 soat",
     "last_3_months": "So'nggi 3 oy",
+    "last_30_days": "So'nggi 30 kun",
     "last_30_minutes": "Oxirgi 30 daqiqa",
     "last_6_hours": "Oxirgi 6 soat",
     "last_7_days": "So‘nggi 7 kun",
+    "last_90_days": "So'nggi 90 kun",
     "maximum": "Maksimum",
     "minimum": "Minimal",
     "ms": "ms",

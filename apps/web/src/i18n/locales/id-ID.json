@@ -1117,10 +1117,24 @@
       "no_certificate_data": "Tidak ada data sertifikat",
       "seconds": "detik",
       "stats": {
+        "last_14_days": "14 hari terakhir",
         "last_24_hours": "24 jam terakhir",
         "last_30_days": "30 hari terakhir",
         "last_365_days": "365 hari terakhir",
         "last_7_days": "7 hari terakhir"
+      },
+      "status_history": {
+        "days_ago": "{{count}} hari lalu",
+        "downtime": "Gangguan",
+        "hours_ago": "{{count}} jam lalu",
+        "no_data": "Tidak ada data",
+        "now": "Sekarang",
+        "operational": "Beroperasi",
+        "partial_outage": "Gangguan sebagian",
+        "per_bar_hours": "{{count}}j / batang",
+        "per_bar_minutes": "{{count}}m / batang",
+        "title": "Riwayat Status",
+        "today": "Hari ini"
       },
       "status": {
         "down": "Offline",
@@ -2136,12 +2150,15 @@
   },
   "timezone": {
     "average": "Rata-rata",
+    "last_14_days": "14 hari terakhir",
     "last_24_hours": "24 jam terakhir",
     "last_3_hours": "3 jam terakhir",
     "last_3_months": "3 bulan terakhir",
+    "last_30_days": "30 hari terakhir",
     "last_30_minutes": "30 menit terakhir",
     "last_6_hours": "6 jam terakhir",
     "last_7_days": "7 hari terakhir",
+    "last_90_days": "90 hari terakhir",
     "maximum": "Maksimum",
     "minimum": "Minimal",
     "ms": "ms",

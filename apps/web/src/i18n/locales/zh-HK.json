@@ -1117,10 +1117,24 @@
       "no_certificate_data": "沒有證書資料",
       "seconds": "秒",
       "stats": {
+        "last_14_days": "過去 14 日",
         "last_24_hours": "最近 24 小時",
         "last_30_days": "過去 30 天",
         "last_365_days": "最近 365 天",
         "last_7_days": "最近7天"
+      },
+      "status_history": {
+        "days_ago": "{{count}} 日前",
+        "downtime": "故障",
+        "hours_ago": "{{count}} 小時前",
+        "no_data": "無資料",
+        "now": "而家",
+        "operational": "正常運作",
+        "partial_outage": "部分故障",
+        "per_bar_hours": "{{count}} 小時 / 格",
+        "per_bar_minutes": "{{count}} 分鐘 / 格",
+        "title": "狀態歷史",
+        "today": "今日"
       },
       "status": {
         "down": "宕機",
@@ -2136,12 +2150,15 @@
   },
   "timezone": {
     "average": "平均值",
+    "last_14_days": "過去 14 日",
     "last_24_hours": "最近24小時",
     "last_3_hours": "最近 3 小時",
     "last_3_months": "最近三個月",
+    "last_30_days": "過去 30 日",
     "last_30_minutes": "最近 30 分鐘",
     "last_6_hours": "最近 6 小時",
     "last_7_days": "最近 7 天",
+    "last_90_days": "過去 90 日",
     "maximum": "最大",
     "minimum": "最小值",
     "ms": "毫秒",

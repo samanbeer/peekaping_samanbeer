@@ -1117,10 +1117,24 @@
       "no_certificate_data": "Ingen sertifikatdata",
       "seconds": "sekunder",
       "stats": {
+        "last_14_days": "Siste 14 dager",
         "last_24_hours": "Siste 24 timer",
         "last_30_days": "Siste 30 dager",
         "last_365_days": "Siste 365 dager",
         "last_7_days": "Siste 7 dager"
+      },
+      "status_history": {
+        "days_ago": "{{count}} dager siden",
+        "downtime": "Nedetid",
+        "hours_ago": "{{count}} timer siden",
+        "no_data": "Ingen data",
+        "now": "Nå",
+        "operational": "Operativ",
+        "partial_outage": "Delvis nedetid",
+        "per_bar_hours": "{{count}} t / stolpe",
+        "per_bar_minutes": "{{count}} min / stolpe",
+        "title": "Statushistorikk",
+        "today": "I dag"
       },
       "status": {
         "down": "Ned",
@@ -2136,12 +2150,15 @@
   },
   "timezone": {
     "average": "Gjennomsnitt",
+    "last_14_days": "Siste 14 dager",
     "last_24_hours": "Siste 24 timer",
     "last_3_hours": "Siste 3 timer",
     "last_3_months": "Siste 3 måneder",
+    "last_30_days": "Siste 30 dager",
     "last_30_minutes": "Siste 30 minutter",
     "last_6_hours": "Siste 6 timer",
     "last_7_days": "Siste 7 dager",
+    "last_90_days": "Siste 90 dager",
     "maximum": "Maksimum",
     "minimum": "Minimum",
     "ms": "ms",

@@ -1117,10 +1117,24 @@
       "no_certificate_data": "Fără date despre certificat",
       "seconds": "secunde",
       "stats": {
+        "last_14_days": "Ultimele 14 zile",
         "last_24_hours": "Ultimele 24 de ore",
         "last_30_days": "Ultimele 30 de zile",
         "last_365_days": "Ultimele 365 de zile",
         "last_7_days": "Ultimele 7 zile"
+      },
+      "status_history": {
+        "days_ago": "acum {{count}} zile",
+        "downtime": "Întrerupere",
+        "hours_ago": "acum {{count}} ore",
+        "no_data": "Fără date",
+        "now": "Acum",
+        "operational": "Operațional",
+        "partial_outage": "Întrerupere parțială",
+        "per_bar_hours": "{{count}}h / bară",
+        "per_bar_minutes": "{{count}}m / bară",
+        "title": "Istoric stare",
+        "today": "Astăzi"
       },
       "status": {
         "down": "Nefuncțional",
@@ -2135,12 +2149,15 @@
   },
   "timezone": {
     "average": "Medie",
+    "last_14_days": "Ultimele 14 zile",
     "last_24_hours": "Ultimele 24 de ore",
     "last_3_hours": "Ultimele 3 ore",
     "last_3_months": "Ultimele 3 luni",
+    "last_30_days": "Ultimele 30 de zile",
     "last_30_minutes": "Ultimele 30 de minute",
     "last_6_hours": "Ultimele 6 ore",
     "last_7_days": "Ultimele 7 zile",
+    "last_90_days": "Ultimele 90 de zile",
     "maximum": "Maxim",
     "minimum": "Minim",
     "ms": "ms",

@@ -1117,10 +1117,24 @@
       "no_certificate_data": "Няма данни за сертификат",
       "seconds": "секунди",
       "stats": {
+        "last_14_days": "Последните 14 дни",
         "last_24_hours": "Последните 24 часа",
         "last_30_days": "Последните 30 дни",
         "last_365_days": "Последните 365 дни",
         "last_7_days": "Последните 7 дни"
+      },
+      "status_history": {
+        "days_ago": "преди {{count}} дни",
+        "downtime": "Прекъсване",
+        "hours_ago": "преди {{count}} часа",
+        "no_data": "Няма данни",
+        "now": "Сега",
+        "operational": "Работи",
+        "partial_outage": "Частично прекъсване",
+        "per_bar_hours": "{{count}} ч / стълб",
+        "per_bar_minutes": "{{count}} мин / стълб",
+        "title": "История на статуса",
+        "today": "Днес"
       },
       "status": {
         "down": "Неработещ",
@@ -2136,12 +2150,15 @@
   },
   "timezone": {
     "average": "Средно",
+    "last_14_days": "Последните 14 дни",
     "last_24_hours": "Последните 24 часа",
     "last_3_hours": "Последните 3 часа",
     "last_3_months": "Последните 3 месеца",
+    "last_30_days": "Последните 30 дни",
     "last_30_minutes": "Последните 30 минути",
     "last_6_hours": "Последните 6 часа",
     "last_7_days": "Последни 7 дни",
+    "last_90_days": "Последните 90 дни",
     "maximum": "Максимум",
     "minimum": "Минимум",
     "ms": "мс",
